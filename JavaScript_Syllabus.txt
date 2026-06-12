@@ -1,0 +1,155 @@
+JavaScript Complete Syllabus
+
+1. JavaScript Basics
+- What is JavaScript?
+  javascript is a interactive programimg code its
+
+- Variables (var, let, const)
+- Data Types
+- Operators
+- Type Conversion
+- Conditional Statements
+- Loops
+- Functions
+- Arrow Functions
+
+2. Scope & Execution
+- Global Scope
+- Function Scope
+- Block Scope
+- Lexical Scope
+- Scope Chain
+- Hoisting
+- Temporal Dead Zone (TDZ)
+- Execution Context
+- Call Stack
+
+3. Functions
+- Function Declaration
+- Function Expression
+- Arrow Function
+- Callback Function
+- Higher Order Function
+- Closure
+- IIFE
+- Recursion
+- Pure vs Impure Functions
+
+4. Arrays
+- Array Basics
+- push, pop, shift, unshift
+- slice, splice
+- map
+- filter
+- reduce
+- find
+- findIndex
+- some
+- every
+- sort
+
+5. Objects
+- Object Creation
+- Object Properties
+- Nested Objects
+- Object Methods
+- Object Destructuring
+- Spread Operator
+- Rest Operator
+- Object.keys()
+- Object.values()
+- Object.entries()
+
+6. DOM
+- DOM Introduction
+- querySelector
+- querySelectorAll
+- getElementById
+- getElementsByClassName
+- Creating Elements
+- Removing Elements
+- Updating Elements
+- Styling Elements
+
+7. Events
+- Event Listeners
+- Click Event
+- Input Event
+- Submit Event
+- Keyboard Events
+- Mouse Events
+- Event Object
+- Event Bubbling
+- Event Capturing
+- Event Delegation
+
+8. ES6+ Features
+- Template Literals
+- Destructuring
+- Spread Operator
+- Rest Operator
+- Default Parameters
+- Optional Chaining
+- Nullish Coalescing
+- Modules (import/export)
+
+9. Asynchronous JavaScript
+- Synchronous vs Asynchronous
+- Callback Functions
+- Callback Hell
+- Promises
+- Promise Methods
+- Async/Await
+- Fetch API
+- Error Handling
+
+10. Browser Storage
+- Local Storage
+- Session Storage
+- Cookies
+
+11. Advanced JavaScript
+- this Keyword
+- call
+- apply
+- bind
+- Prototype
+- Prototype Inheritance
+- Classes
+- OOP Concepts
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+
+12. Memory & Performance
+- Memory Heap
+- Call Stack
+- Event Loop
+- Microtask Queue
+- Macrotask Queue
+- Debouncing
+- Throttling
+
+13. Copying & References
+- Primitive vs Reference Types
+- Shallow Copy
+- Deep Copy
+- structuredClone()
+
+14. Important Interview Topics
+- Hoisting
+- Closure
+- Lexical Scope
+- Scope Chain
+- Event Loop
+- Promises
+- Async/Await
+- this Keyword
+- call/apply/bind
+- Debounce vs Throttle
+- Shallow Copy vs Deep Copy
+- null vs undefined
+- == vs ===
+- DOM Manipulation
+- Event Delegation

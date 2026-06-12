@@ -1,0 +1,337 @@
+JAVASCRIPT MASTERY PLAN
+Duration: 7 June – 30 June
+
+Daily Study Structure (2–3 Hours)
+
+Part 1 (45 min): Learn concepts
+Part 2 (45 min): Write code yourself
+Part 3 (30 min): Solve practice questions
+Part 4 (15 min): Revision of previous day
+
+==================================================
+WEEK 1 (7 June – 13 June)
+Goal: Build Strong JavaScript Foundation
+==================================================
+
+7 June (done)
+  - What is JavaScript?
+      JavaScript is a high-level, interpreted programming language used to make web pages interactive and dynamic.
+
+        #It allows us to perform actions like:
+          -Handling button clicks
+          -Form validation
+          -Updating content without refreshing the page
+          -Communicating with servers through APIs
+
+        T#oday JavaScript is used for:
+          -Frontend development
+          -Backend development (Node.js)
+          -Mobile apps
+          -Desktop applications
+
+        #Short Answer
+          JavaScript is a programming language used to create interactive and dynamic web applications.
+
+  - Why do we use JavaScript?
+    HTML creates the structure of a webpage and CSS styles it, but JavaScript adds functionality and interactivity.
+
+    #For example:
+      -Clicking buttons
+      -Showing popups
+      -Form validation
+      -Fetching data from APIs
+      -Creating animations
+
+  - How JavaScript works
+     When a browser loads a webpage:
+      step-1 Browser reads JavaScript code.
+      step-2 JavaScript Engine (V8 in Chrome) parses the code.
+      step-3 The engine converts the code into machine-understandable instructions.
+      step-4 The Call Stack executes the code line by line.
+
+        *Simple Flow*
+          JavaScript Code
+                ↓
+          JavaScript Engine (V8)
+                ↓
+          Execution Context
+                ↓
+          Call Stack
+                ↓
+          Output
+
+  - What is a Variable?
+    A variable is a container used to store data values in memory so they can be used later in the program.
+
+  - What is the difference between var, let and const?
+    #JavaScript provides three ways to declare variables:
+      -var
+      -let
+      -const
+
+    #The main differences are scope, redeclaration, and reassignment.
+      Feature	        var	        let	    const
+      Redeclare	      Yes	        No	    No
+      Reassign	      Yes	        Yes	    No
+      Scope	          Function	  Block	  Block
+      Modern Usage	  No	        Yes	    Yes
+
+  - What is var?
+      #var is the old way of declaring variables before ES6.
+      #It is function-scoped and allows both redeclaration and reassignment.
+
+  - What is let?
+      #let was introduced in ES6.
+      #It is block-scoped and allows reassignment but does not allow redeclaration in the same scope.
+
+  - What is const?
+      #const is used for variables whose reference should not change after initialization
+      #It is block-scoped and does not allow reassignment.
+
+  - Which should we use: var, let, or const?
+      #In modern JavaScript:
+        -Use const by default.
+        -Use let when the value needs to change.
+        -Avoid var unless maintaining old code.
+
+  - What is V8 Engine?
+      #V8 is Google's JavaScript Engine.
+        #It is used by:
+          -Google Chrome
+          -Node.js
+
+        #Its job is to execute JavaScript code efficiently by converting it into machine code.
+
+        #Short Answer
+          -V8 is the JavaScript engine used by Chrome and Node.js to execute JavaScript code.
+
+  - What is console.log()?
+    console.log() is used to print values and debug information in the browser console.
+
+  Practice:
+  - Create 20 variable examples
+  - Build a simple student information program
+
+8 June
+- Data Types
+- Primitive vs Non-Primitive
+- Type Conversion
+Practice:
+- Convert string to number
+- Convert number to string
+- Predict outputs
+
+9 June
+- Operators
+  - Arithmetic
+  - Comparison
+  - Logical
+  - Assignment
+Practice:
+- Calculator examples
+
+10 June
+- Conditional Statements
+  - if
+  - else
+  - else if
+  - switch
+Practice:
+- Grade calculator
+- Age checker
+
+11 June
+- Loops
+  - for
+  - while
+  - do while
+Practice:
+- Pattern programs
+- Multiplication table
+
+12 June
+- Functions
+- Function Declaration
+- Function Expression
+- Arrow Functions
+Practice:
+- 15 function questions
+
+13 June
+Revision + Mini Project
+Project:
+- Student Result System
+
+==================================================
+WEEK 2 (14 June – 20 June)
+Goal: Scope + Functions Mastery
+==================================================
+
+14 June
+- Global Scope
+- Function Scope
+- Block Scope
+
+15 June
+- Lexical Scope
+- Scope Chain
+
+16 June
+- Hoisting
+- Temporal Dead Zone (TDZ)
+
+17 June
+- Execution Context
+- Call Stack
+
+18 June
+- Callback Functions
+- Higher Order Functions
+
+19 June
+- Closure
+
+20 June
+- IIFE
+- Recursion
+- Pure vs Impure Functions
+
+==================================================
+WEEK 3 (21 June – 24 June)
+Goal: Arrays & Objects Mastery
+==================================================
+
+21 June
+- Array Basics
+- push, pop, shift, unshift
+- slice, splice
+
+22 June
+- map
+- filter
+- reduce
+
+23 June
+- find
+- findIndex
+- some
+- every
+- sort
+
+24 June
+- Object Creation
+- Properties
+- Methods
+- Nested Objects
+- Destructuring
+- Spread
+- Rest
+- Object.keys()
+- Object.values()
+- Object.entries()
+
+==================================================
+WEEK 4 (25 June – 27 June)
+Goal: DOM + Events
+==================================================
+
+25 June
+- DOM Introduction
+- querySelector
+- querySelectorAll
+- getElementById
+- getElementsByClassName
+
+26 June
+- Create Elements
+- Remove Elements
+- Update Elements
+- Styling Elements
+Project:
+- Dynamic To-Do List
+
+27 June
+- Event Listener
+- Click Event
+- Input Event
+- Submit Event
+- Keyboard Events
+- Mouse Events
+- Event Object
+- Event Bubbling
+- Event Capturing
+- Event Delegation
+
+==================================================
+WEEK 5 (28 June – 30 June)
+Goal: Modern JS + Advanced Concepts
+==================================================
+
+28 June
+- Template Literals
+- Destructuring
+- Spread Operator
+- Rest Operator
+- Default Parameters
+- Optional Chaining
+- Nullish Coalescing
+- Modules (import/export)
+
+29 June
+- Synchronous vs Asynchronous
+- Callback Hell
+- Promises
+- Promise Methods
+- Async/Await
+- Fetch API
+- Error Handling
+
+30 June
+- this Keyword
+- call, apply, bind
+- Prototype
+- Classes
+- OOP Concepts
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Event Loop
+- Microtask Queue
+- Macrotask Queue
+- Debouncing
+- Throttling
+- Shallow Copy vs Deep Copy
+- structuredClone()
+- null vs undefined
+- == vs ===
+
+==================================================
+FINAL PROJECTS
+==================================================
+
+1. Calculator
+2. To-Do App
+3. Digital Clock
+4. Quiz App
+5. Weather App
+6. Expense Tracker
+7. Notes App
+8. Movie Search App
+9. E-commerce Product Page
+10. Portfolio Website
+
+==================================================
+TOP 10 INTERVIEW TOPICS
+==================================================
+
+1. Hoisting
+2. Closure
+3. Scope Chain
+4. Lexical Scope
+5. Event Loop
+6. Promises
+7. Async/Await
+8. this Keyword
+9. call/apply/bind
+10. Event Delegation

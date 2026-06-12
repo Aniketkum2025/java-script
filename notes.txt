@@ -1,0 +1,30 @@
+JAVASCRIPT-COMPLETE
+
+Day-1 Lesson
+
+1.What is javascript ?
+  javascript is a programming language used to make web pages interactive.
+
+  Without JavaScript:
+  Buttons won't work
+  Forms won't work
+  Search won't work
+  Like button won't work
+
+  With JavaScript:
+  Buttons work
+  Forms work
+  Search works
+  Videos play
+
+  Example
+  Think of a bike.
+  Body = HTML
+  Paint = CSS
+  Engine = JavaScript
+
+2-what is Variabl?
+A Variabl is a container used to store data.
+
+
+
