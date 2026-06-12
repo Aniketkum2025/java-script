@@ -84,6 +84,7 @@ Goal: Build Strong JavaScript Foundation
       #let was introduced in ES6.
       #It is block-scoped and allows reassignment but does not allow redeclaration in the same scope.
 
+
   - What is const?
       #const is used for variables whose reference should not change after initialization
       #It is block-scoped and does not allow reassignment.
