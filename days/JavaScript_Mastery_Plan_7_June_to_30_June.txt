@@ -115,6 +115,25 @@ Goal: Build Strong JavaScript Foundation
 
 8 June
 - Data Types
+  A Data Type tells JavaScript what kind of value is stored in a variable.
+    Example:  let name = "Aniket";
+              let age = 20;
+              let isStudent = true;
+
+    1. Primitive Data Types
+      #Data
+      #String
+      #Number
+      #Boolean
+      #Undefined
+      #Null
+      #BigInt
+      #Symbol
+
+    2. Non-Primitive Data Types
+      #Object
+      #Array
+      #function
 
 - Primitive vs Non-Primitive
 - Type Conversion
