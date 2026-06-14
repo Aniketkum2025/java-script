@@ -115,6 +115,7 @@ Goal: Build Strong JavaScript Foundation
 
 8 June
 - Data Types
+
 - Primitive vs Non-Primitive
 - Type Conversion
 Practice:
